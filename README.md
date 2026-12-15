@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 <!--
   ต้นแบบ README.md งานเดี่ยว I1 (บทที่ 1) รายวิชา ITM231
   - ข้อความในกรอบคอมเมนต์ (เปิดด้วย <!- - และปิดด้วย - ->) แบบนี้คือคำอธิบาย ไม่แสดงบน GitHub ลบหรือเก็บไว้ก็ได้
@@ -47,7 +46,7 @@
 
 <!-- ประเภท: HTML / CSS / รูป / JS · :---: คือจัดกึ่งกลาง ---: ชิดขวา :--- ชิดซ้าย -->
 
-![หน้าจอแท็บ Network](img/css.png)
+![หน้าจอแท็บ Network](itm231-lab01\img\css.png)
 
 ### 1.2 เปิด URL ที่ไม่มีอยู่จริง
 
@@ -105,7 +104,7 @@
 
 ### 3.1 ผลการเปิดบริการ
 
-![XAMPP Control Panel ที่ Apache และ MySQL เป็นสีเขียว](img/02.png)
+![XAMPP Control Panel ที่ Apache และ MySQL เป็นสีเขียว](itm231-lab01\img\02.png)
 
 | รายการ | ผลที่ได้ |
 |--------|---------|
@@ -132,7 +131,7 @@
 
 ## ปัญหาที่ 4 งานหายเพราะไม่มีประวัติ
 
-- **ลิงก์ Repository:** <https://github.com/[ชื่อผู้ใช้]/itm231-lab01>
+- **ลิงก์ Repository:** <https://github.com/sutthida68/itm231-lab01>git
 - **จำนวน commit:** 7
 
 ผลจาก `git log --oneline`:
@@ -173,7 +172,7 @@
 
 ### 5.3 ผลลัพธ์
 
-![หน้า shop.php ที่แสดงผลถูกต้อง](img/03.png)
+![หน้า shop.php ที่แสดงผลถูกต้อง](images/p5-shop.png)
 
 - [ ] View page source แล้วไม่พบโค้ด PHP
 - [ ] commit และ push shop.php ขึ้น Repository แล้ว
