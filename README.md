@@ -46,7 +46,7 @@
 
 <!-- ประเภท: HTML / CSS / รูป / JS · :---: คือจัดกึ่งกลาง ---: ชิดขวา :--- ชิดซ้าย -->
 
-![หน้าจอแท็บ Network](itm231-lab01/img/css.png)
+![หน้าจอแท็บ Network](itm231-lab01\img\css.png)
 
 ### 1.2 เปิด URL ที่ไม่มีอยู่จริง
 
@@ -104,7 +104,7 @@
 
 ### 3.1 ผลการเปิดบริการ
 
-![XAMPP Control Panel ที่ Apache และ MySQL เป็นสีเขียว](images/p3-xampp.png)
+![XAMPP Control Panel ที่ Apache และ MySQL เป็นสีเขียว](itm231-lab01\img\02.png)
 
 | รายการ | ผลที่ได้ |
 |--------|---------|
@@ -131,8 +131,8 @@
 
 ## ปัญหาที่ 4 งานหายเพราะไม่มีประวัติ
 
-- **ลิงก์ Repository:** <https://github.com/[ชื่อผู้ใช้]/itm231-lab01>
-- **จำนวน commit:** ...
+- **ลิงก์ Repository:** <https://github.com/sutthida68/itm231-lab01>git
+- **จำนวน commit:** 7
 
 ผลจาก `git log --oneline`:
 
@@ -142,10 +142,10 @@
 
 ตรวจตนเองก่อนส่ง:
 
-- [ ] ตั้ง `user.name` และ `user.email` ตรงกับบัญชี GitHub
-- [ ] commit อย่างน้อย 2 ครั้ง ข้อความสื่อความหมาย
-- [ ] push ขึ้น GitHub แล้ว เปิดลิงก์ในหน้าต่างไม่ระบุตัวตนได้
-- [ ] ไม่มีไฟล์ลับ เช่น `.env`
+- [ X ] ตั้ง `user.name` และ `user.email` ตรงกับบัญชี GitHub
+- [ X ] commit อย่างน้อย 2 ครั้ง ข้อความสื่อความหมาย
+- [ X ] push ขึ้น GitHub แล้ว เปิดลิงก์ในหน้าต่างไม่ระบุตัวตนได้
+- [ X ] ไม่มีไฟล์ลับ เช่น `.env`
 
 ---
 
