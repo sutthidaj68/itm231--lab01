@@ -46,7 +46,7 @@
 
 <!-- ประเภท: HTML / CSS / รูป / JS · :---: คือจัดกึ่งกลาง ---: ชิดขวา :--- ชิดซ้าย -->
 
-![หน้าจอแท็บ Network](itm231-lab01\img\css.png)
+![หน้าจอแท็บ Network]([css.png])
 
 ### 1.2 เปิด URL ที่ไม่มีอยู่จริง
 
@@ -104,7 +104,7 @@
 
 ### 3.1 ผลการเปิดบริการ
 
-![XAMPP Control Panel ที่ Apache และ MySQL เป็นสีเขียว](itm231-lab01\img\02.png)
+![XAMPP Control Panel ที่ Apache และ MySQL เป็นสีเขียว](02.png)
 
 | รายการ | ผลที่ได้ |
 |--------|---------|
@@ -172,7 +172,7 @@
 
 ### 5.3 ผลลัพธ์
 
-![หน้า shop.php ที่แสดงผลถูกต้อง](images/p5-shop.png)
+![หน้า shop.php ที่แสดงผลถูกต้อง](03.png)
 
 - [ ] View page source แล้วไม่พบโค้ด PHP
 - [ ] commit และ push shop.php ขึ้น Repository แล้ว
